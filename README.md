@@ -1,5 +1,3 @@
-![FastDeploy Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:4a90d9&height=200&section=header&text=FastDeploy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automatizamos%20tu%20negocio.%20Tú%20dedícate%20a%20crecer.&descAlignY=58&descSize=18)
-
 # Felipe Quirola
 
 **Desarrollador Full Stack · Automatización con IA y CRM · Quito, Ecuador**
