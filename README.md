@@ -1,26 +1,31 @@
-![FastDeploy Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:4a90d9&height=200&section=header&text=FastDeploy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automatizamos%20tu%20negocio.%20Tú%20solo%20escala.&descAlignY=58&descSize=18)
+![FastDeploy Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:4a90d9&height=200&section=header&text=FastDeploy&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automatizamos%20tu%20negocio.%20Tú%20dedícate%20a%20crecer.&descAlignY=58&descSize=18)
 
-# Felipe Quirola — FastDeploy
+# Felipe Quirola
 
-**Fundador · Automatizaciones con IA y Desarrollo Web · Ecuador**
+**Desarrollador Full Stack · Automatización con IA y CRM · Quito, Ecuador**
 
----
-
-Somos FastDeploy — construimos sistemas que hacen trabajar a los negocios solos.
-Ayudamos a empresas ecuatorianas a eliminar tareas repetitivas,
-capturar más clientes y escalar sin contratar más personal,
-usando automatizaciones inteligentes y páginas web profesionales.
+Construyo sistemas que les quitan trabajo repetitivo a los negocios: chatbots, CRMs, reservas, pagos y flujos automatizados. A través de **FastDeploy** ayudo a empresas ecuatorianas a atender mejor, captar más clientes y crecer sin ahogarse en tareas manuales.
 
 ---
 
-## Lo que hacemos en FastDeploy
+## En qué estoy
+
+- **FastDeploy**: automatización con IA y desarrollo web para negocios
+- **Constecoin** (pasantía, desde agosto de 2026): CRM de la empresa, inventario de activos de TI y automatizaciones
+- **DesarrollaPRO**: automatizaciones comerciales en Zoho CRM
+- **Escuela Politécnica Nacional**: Ingeniería en Ciencias de la Computación
+
+---
+
+## Lo que puedo hacer por tu negocio
 
 | Servicio | Qué resuelve |
 |---|---|
-| Chatbots con IA | Atención al cliente 24/7 sin intervención humana |
-| Marketing Automatizado | Seguimiento y captación de leads en piloto automático |
-| Páginas Web y Sistemas | Desde landing pages hasta CRMs a medida |
-| Gestión de Pedidos | Ventas e inventario sincronizados en tiempo real |
+| Chatbots con IA | Atiende a tus clientes 24/7 |
+| Captación y seguimiento de leads | Que ningún interesado se quede sin respuesta |
+| Páginas web y sistemas | Desde una landing page hasta un CRM a medida |
+| Reservas, pedidos y pagos | Ventas en línea y en tiempo real |
+| Automatización de procesos | Recordatorios, reportes e integraciones entre tus herramientas |
 
 ---
 
@@ -33,15 +38,19 @@ usando automatizaciones inteligentes y páginas web profesionales.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge&logo=zoho&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
 
 ---
 
 ## Proyectos destacados
 
-- **[crm-inmobiliario](https://github.com/FelipeQuirola/crm-inmobiliario)** — CRM completo para inmobiliarias con pipeline de ventas, gestión de leads e integración con redes sociales
-- **[hostal-casa-colonial-viena](https://github.com/FelipeQuirola/hostal-casa-colonial-viena)** — Sistema de reservas y pagos online para hostal boutique en el Centro Histórico de Quito
-- **[cosmopolitan-group-web](https://github.com/FelipeQuirola/cosmopolitan-group-web)** — Web con chat conversacional que conecta clientes con asesores financieros
+- **[CRM Inmobiliario](https://github.com/FelipeQuirola/crm-inmobiliario)**: pipeline de ventas, gestión de leads, propiedades e integración con redes sociales. `NestJS` `React` `PostgreSQL`
+- **[Hostal Casa Colonial Viena](https://github.com/FelipeQuirola/hostal-casa-colonial-viena)**: reservas y pagos en línea para un hostal en el Centro Histórico de Quito. `React` `Node.js` `Supabase` `Payphone`
+- **[Cosmopolitan Group Web](https://github.com/FelipeQuirola/cosmopolitan-group-web)**: sitio con chat conversacional que precalifica clientes y los conecta con asesores financieros. `React` `TypeScript` `IA`
 
 ---
 
@@ -53,12 +62,13 @@ usando automatizaciones inteligentes y páginas web profesionales.
 
 ## Hablemos
 
-¿Querés automatizar tu negocio o necesitás un sistema a medida?
-Conversemos sin compromiso.
+¿Quieres automatizar tu negocio o necesitas un sistema a medida? Conversemos sin compromiso.
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593963751624)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/fast.deploy)
 [![Web](https://img.shields.io/badge/fastdeployec.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fastdeployec.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/felipequirolasotomayor)
+[![Portafolio](https://img.shields.io/badge/Portafolio-1a1a2e?style=for-the-badge&logo=github&logoColor=white)](https://felipequirola.github.io)
 
 ---
 
